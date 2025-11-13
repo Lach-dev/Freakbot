@@ -1,0 +1,23 @@
+{
+  "servers": [
+    {
+      "guild_id": "YOUR_GUILD_ID_HERE",
+      "muted_role_id": "YOUR_MUTED_ROLE_ID_HERE"
+    },
+    {
+      "guild_id": "YOUR_GUILD_ID_HERE",
+      "muted_role_id": "YOUR_MUTED_ROLE_ID_HERE"
+    }
+  ],
+  "DB": {
+    "user": "YOUR_DB_USER_HERE",
+    "password": "YOUR_DB_PASSWORD_HERE",
+    "host": "YOUR_DB_HOST_HERE",
+    "port": "YOUR_DB_PORT_HERE",
+    "database": "YOUR_DB_NAME_HERE"
+  },
+  "Discord" : {
+    "srv_channel_id": "YOUR_SRV_CHANNEL_ID_HERE",
+    "token" : "YOUR_DISCORD_BOT_TOKEN_HERE"
+  }
+}
